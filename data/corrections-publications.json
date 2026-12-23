@@ -8,12 +8,14 @@
     "À chaque nouvel export Scholar, ces corrections restent valables tant que",
     "les clés ne changent pas ; le rapport de relecture signale les nouveaux cas."
   ],
-
   "exclusions": {
     "horncontributions": "Titre réduit au nom d'une société savante, sans article identifiable derrière.",
-    "fovetsensory": "Le champ titre contient un fragment de corps de texte, pas un titre."
+    "fovetsensory": "Le champ titre contient un fragment de corps de texte, pas un titre.",
+    "deneve2026brain": "Doublon de deneve2026multi (mêmes auteurs, même année) : Scholar a mis le nom de la revue à la place du titre.",
+    "rogers2026322": "Fragment de bibliographie d'un manuel allemand (« 322 A. Hasan et al. »), pas une publication.",
+    "thillard2025psychiatric": "Doublon de thillard2025correction, le même rectificatif indexé deux fois.",
+    "zahid2018diazepam": "Ali ne figure pas parmi les auteurs : article rattaché par erreur à son profil Scholar."
   },
-
   "remplacements": {
     "amadb": {
       "_motif": "Export Scholar corrompu : la liste d'auteurs avait débordé dans le champ titre, tronquant celui-ci à « Motor Learning Induces Plasticity in the ». Références rétablies depuis Crossref, auteurs reconstitués depuis le champ corrompu.",
@@ -33,12 +35,18 @@
       "revue": "Cerebral Cortex",
       "doi": "10.1093/cercor/bhw048"
     },
-
     "bruchhagedrum": {
       "_motif": "Titre de version préliminaire, sans année ni revue dans l'export. Le DOI rattache l'entrée à l'article publié ; la déduplication par DOI la fusionne alors avec la version complète déjà présente.",
       "annee": 2020,
       "revue": "Scientific Reports",
       "doi": "10.1038/s41598-020-65877-2"
+    },
+    "deneve2026expressive": {
+      "_motif": "Crossref renvoyait le matériel supplémentaire au lieu de l'article.",
+      "doi": "10.1037/neu0001041"
     }
+  },
+  "exclusionsParTitre": {
+    "MULTIMODHAL, a multicenter phase 3 randomized controlled trial: fMRI-based symptom capture for guiding rTMS treatment of drug-resistant hallucinations in patients with schizophrenia": "Autre version de la prépublication medRxiv jardri2026multimodhal, avec laquelle elle partage sa clé."
   }
 }

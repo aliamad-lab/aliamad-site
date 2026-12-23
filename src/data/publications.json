@@ -57,30 +57,6 @@
   ]
  },
  {
-  "cle": "deneve2026brain",
-  "type": "article",
-  "titre": "BRAIN COMMUNICATIONS",
-  "auteurs": [
-   "Denève, Agnès",
-   "Dubos, Aurore Mahut",
-   "Tran, Thi Mai",
-   "Renard, Antoine",
-   "Carpentier, Coline",
-   "Forestier, Nathalie",
-   "Kuchcinski, Grégory",
-   "Lopes, Renaud",
-   "Amad, Ali",
-   "Lebouvier, Thibaud",
-   "others"
-  ],
-  "annee": 2026,
-  "revue": "",
-  "volume": "",
-  "numero": "",
-  "pages": "",
-  "editeur": ""
- },
- {
   "cle": "demesmaeker2026consultation",
   "type": "article",
   "titre": "Consultation-Liaison Psychiatry Interventions: The Sooner, The Better",
@@ -137,7 +113,7 @@
   "volume": "",
   "numero": "",
   "pages": "00207640261456762",
-  "editeur": "SAGE Publications Sage UK: London, England",
+  "editeur": "SAGE Publications, Sage UK: London, England",
   "doi": "10.1177/00207640261456762",
   "titreCrossref": "Deterioration of Psychiatric Care in French Prisons",
   "score": 1,
@@ -147,6 +123,132 @@
   "accesLibre": false,
   "urlAccesLibre": null,
   "institutions": []
+ },
+ {
+  "cle": "mastellari2026determinants",
+  "type": "article",
+  "titre": "Determinants of Treatment Response to Benzodiazepines in Catatonia: A Systematic Review and Meta-Analysis",
+  "auteurs": [
+   "Mastellari, Tomas",
+   "Verrastro, Marco",
+   "Cherruaud, Lucie",
+   "Atti, Anna-Rita",
+   "Bordier, Cécile",
+   "Amad, Ali"
+  ],
+  "annee": 2026,
+  "revue": "Schizophrenia bulletin",
+  "volume": "52",
+  "numero": "6",
+  "pages": "sbag139",
+  "editeur": "Oxford University Press",
+  "doi": "10.1093/schbul/sbag139",
+  "titreCrossref": "Determinants of Treatment Response to Benzodiazepines in Catatonia: A Systematic Review and Meta-Analysis",
+  "score": 1,
+  "openalex": "https://openalex.org/W7239393052",
+  "citations": 0,
+  "revueOpenAlex": "Schizophrenia Bulletin",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "King's College London",
+    "pays": "GB"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   },
+   {
+    "nom": "University of Bologna",
+    "pays": "IT"
+   }
+  ]
+ },
+ {
+  "cle": "amad2026psychiatrists",
+  "type": "article",
+  "titre": "Do psychiatrists have a spider-sense? Clinical impressions as violations of interpersonal Bayesian expectation",
+  "auteurs": [
+   "Amad, Ali",
+   "D’hondt, Fabien",
+   "Gauld, Christophe",
+   "Bertoux, Maxime",
+   "Daoudi, Mohamed",
+   "Fovet, Thomas"
+  ],
+  "annee": 2026,
+  "revue": "Brain",
+  "volume": "",
+  "numero": "",
+  "pages": "awag365",
+  "editeur": "Oxford University Press",
+  "doi": "10.1093/brain/awag365",
+  "titreCrossref": "Do psychiatrists have a spider sense? Clinical impressions as violation of interpersonal Bayesian expectation",
+  "score": 0.9,
+  "openalex": "https://openalex.org/W7223661467",
+  "citations": 0,
+  "revueOpenAlex": "Brain",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lyon 1 Université",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hospices Civils de Lyon",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences, Société, Historicité, Éducation et Pratiques",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Institut Mines-Télécom",
+    "pays": "FR"
+   },
+   {
+    "nom": "IMT Nord Europe",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre de Recherche en Informatique, Signal et Automatique de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centrale Lille Institut",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "vivier2026electroconvulsive",
@@ -167,16 +269,82 @@
   "editeur": ""
  },
  {
+  "cle": "deneve2026expressive",
+  "type": "article",
+  "titre": "Expressive prosody in behavioral variant frontotemporal degeneration and late-onset psychiatric disorders.",
+  "auteurs": [
+   "Denève, Agnès",
+   "Villain, Marie",
+   "Bordier, Cécile",
+   "Denis, Constance",
+   "Carpentier, Coline",
+   "Forestier, Nathalie",
+   "Renard, Antoine",
+   "Dumont, Julien",
+   "Lopes, Renaud",
+   "Kuchcinski, Grégory",
+   "others"
+  ],
+  "annee": 2026,
+  "revue": "Neuropsychology",
+  "volume": "40",
+  "numero": "2",
+  "pages": "128",
+  "editeur": "American Psychological Association",
+  "doi": "10.1037/neu0001041",
+  "titreCrossref": "Expressive prosody in behavioral variant frontotemporal degeneration and late-onset psychiatric disorders.",
+  "score": 1,
+  "openalex": "https://openalex.org/W4414994258",
+  "citations": 4,
+  "revueOpenAlex": "Neuropsychology",
+  "accesLibre": true,
+  "urlAccesLibre": "https://doi.org/10.1037/neu0001041",
+  "institutions": [
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sorbonne Université",
+    "pays": "FR"
+   },
+   {
+    "nom": "Institut du Cerveau",
+    "pays": "FR"
+   },
+   {
+    "nom": "University of Liège",
+    "pays": "BE"
+   }
+  ]
+ },
+ {
   "cle": "horn2026functional",
   "type": "article",
-  "titre": "Functional Somatic Disorder: a Post-Medical event Stress Disorder?",
+  "titre": "Functional Somatic Disorder: A Postmedical Event Stress Disorder?",
   "auteurs": [
    "Horn, Mathilde",
    "Fovet, Thomas",
    "Lemogne, Cédric",
    "Vaiva, Guillaume",
    "Amad, Ali",
-   "D’Hondt, Fabien"
+   "D'Hondt, Fabien"
   ],
   "annee": 2026,
   "revue": "Journal of the Academy of Consultation-Liaison Psychiatry",
@@ -186,7 +354,7 @@
   "editeur": "Elsevier",
   "doi": "10.1016/j.jaclp.2026.07.004",
   "titreCrossref": "Functional Somatic Disorder: A Postmedical Event Stress Disorder?",
-  "score": 0.83,
+  "score": 1,
   "openalex": "https://openalex.org/W7169527327",
   "citations": 0,
   "revueOpenAlex": "Journal of the Academy of Consultation-Liaison Psychiatry",
@@ -206,15 +374,11 @@
     "pays": "FR"
    },
    {
-    "nom": "Délégation Paris 5",
+    "nom": "Lille Neurosciences & Cognition",
     "pays": "FR"
    },
    {
     "nom": "Université Paris Cité",
-    "pays": "FR"
-   },
-   {
-    "nom": "Sorbonne Université",
     "pays": "FR"
    },
    {
@@ -226,11 +390,7 @@
     "pays": "FR"
    },
    {
-    "nom": "Sorbonne Paris Cité",
-    "pays": "FR"
-   },
-   {
-    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "nom": "Hôtel-Dieu de Paris",
     "pays": "FR"
    },
    {
@@ -238,8 +398,8 @@
     "pays": "FR"
    },
    {
-    "nom": "Institut Pasteur de Lille",
-    "pays": "FR"
+    "nom": "King's College London",
+    "pays": "GB"
    }
   ]
  },
@@ -439,6 +599,50 @@
   ]
  },
  {
+  "cle": "vivier2026electroconvulsivotherapie",
+  "type": "inproceedings",
+  "titre": "L’électroconvulsivothérapie, toute une (psycho) éducation!",
+  "auteurs": [
+   "Vivier, Jules",
+   "Musset, Emilie",
+   "Magnat, Maeva",
+   "Fovet, Thomas",
+   "Amad, Ali"
+  ],
+  "annee": 2026,
+  "revue": "Annales Médico-psychologiques, revue psychiatrique",
+  "volume": "184",
+  "numero": "1",
+  "pages": "28–31",
+  "editeur": "",
+  "doi": "10.1016/j.amp.2024.03.009",
+  "titreCrossref": "L’électroconvulsivothérapie, toute une (psycho)éducation !",
+  "score": 1,
+  "openalex": "https://openalex.org/W4398785380",
+  "citations": 0,
+  "revueOpenAlex": "Annales Médico-psychologiques revue psychiatrique",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": null
+   }
+  ]
+ },
+ {
   "cle": "deneve2026multi",
   "type": "article",
   "titre": "Multi-level language deficits in behavioural frontotemporal degeneration and related disorders",
@@ -460,7 +664,7 @@
   "volume": "8",
   "numero": "2",
   "pages": "fcag116",
-  "editeur": "Oxford University Press UK",
+  "editeur": "Oxford University Press, UK",
   "doi": "10.1093/braincomms/fcag116",
   "titreCrossref": "Multi-level language deficits in behavioural frontotemporal degeneration and related disorders",
   "score": 1,
@@ -507,7 +711,7 @@
   "volume": "31",
   "numero": "2",
   "pages": "1171–1172",
-  "editeur": "Nature Publishing Group UK London",
+  "editeur": "Nature Publishing Group UK, London",
   "doi": "10.1038/s41380-025-03363-9",
   "titreCrossref": "No precision psychiatry without clinical precision",
   "score": 1,
@@ -576,6 +780,80 @@
   "numero": "",
   "pages": "",
   "editeur": ""
+ },
+ {
+  "cle": "dahan2026sleep",
+  "type": "article",
+  "titre": "Sleep alterations in patients with Catatonia: A scoping review and a case illustration",
+  "auteurs": [
+   "Dahan, Louise",
+   "Stern, Emilie",
+   "Amad, Ali",
+   "Abderrahmane, Delphine",
+   "Lejoyeux, Michel",
+   "Maruani, Julia",
+   "Geoffroy, Pierre A"
+  ],
+  "annee": 2026,
+  "revue": "Sleep Medicine",
+  "volume": "147",
+  "numero": "",
+  "pages": "109183",
+  "editeur": "Elsevier",
+  "doi": "10.1016/j.sleep.2026.109183",
+  "titreCrossref": "Sleep alterations in patients with Catatonia: A scoping review and a case illustration",
+  "score": 1,
+  "openalex": "https://openalex.org/W7171859686",
+  "citations": 0,
+  "revueOpenAlex": "Sleep Medicine",
+  "accesLibre": true,
+  "urlAccesLibre": "https://www.sciencedirect.com/science/article/pii/S1389945726004223/pdf",
+  "institutions": [
+   {
+    "nom": "GHU Paris psychiatrie & neurosciences",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Laboratoire de Psychopathologie et Processus de Santé",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   },
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Bichat-Claude-Bernard",
+    "pays": "FR"
+   },
+   {
+    "nom": "NeuroDiderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Groupe Hospitalo-Universitaire Paris Nord",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "watteau2026hearing",
@@ -698,12 +976,24 @@
   "cle": "braithwaite2026use",
   "type": "article",
   "titre": "Use of electroconvulsive therapy in Nordic and western European countries",
-  "auteurs": [],
+  "auteurs": [
+   "Braithwaite, Richard",
+   "Amad, Ali",
+   "Cattaneo, Carlo Ignazio",
+   "Di Pauli, Jan",
+   "Finnegan, Martha",
+   "Frias, Pedro",
+   "Gonçalves-Pinho, Manuel",
+   "Grözinger, Michael",
+   "Järventausta, Kaija",
+   "Jørgensen, Anders",
+   "others"
+  ],
   "annee": 2026,
   "revue": "European psychiatry",
-  "volume": "",
-  "numero": "",
-  "pages": "1–50",
+  "volume": "69",
+  "numero": "1",
+  "pages": "e84",
   "editeur": "Cambridge University Press",
   "doi": "10.1192/j.eurpsy.2026.12238",
   "titreCrossref": "Use of electroconvulsive therapy in Nordic and western European countries",
@@ -993,7 +1283,7 @@
   "volume": "25",
   "numero": "1",
   "pages": "550",
-  "editeur": "BioMed Central London",
+  "editeur": "BioMed Central, London",
   "doi": "10.1186/s12888-025-06918-w",
   "titreCrossref": "Can somatic symptom disorder be an iatrogenic disease?",
   "score": 1,
@@ -1078,37 +1368,63 @@
   ]
  },
  {
-  "cle": "deneve2025expressive",
+  "cle": "thillard2025correction",
   "type": "article",
-  "titre": "Expressive prosody in behavioral variant frontotemporal degeneration and late-onset psychiatric disorders.",
+  "titre": "Correction: Psychiatric adverse events associated with infliximab: a cohort study from the French nationwide discharge abstract database",
   "auteurs": [
-   "Denève, Agnès",
-   "Villain, Marie",
-   "Bordier, Cécile",
-   "Denis, Constance",
-   "Carpentier, Coline",
-   "Forestier, Nathalie",
-   "Renard, Antoine",
-   "Dumont, Julien",
-   "Lopes, Renaud",
-   "Kuchcinski, Grégory",
-   "others"
+   "Thillard, Eve-Marie",
+   "Gautier, Sophie",
+   "Babykina, Evgeniya",
+   "Carton, Louise",
+   "Amad, Ali",
+   "Bouzillé, Guillaume",
+   "Beuscart, Jean-Baptiste",
+   "Chazard, Emmanuel"
   ],
   "annee": 2025,
-  "revue": "Neuropsychology",
-  "volume": "",
+  "revue": "Frontiers in pharmacology",
+  "volume": "16",
   "numero": "",
-  "pages": "",
-  "editeur": "American Psychological Association",
-  "doi": "10.1037/neu0001041.supp",
-  "titreCrossref": "Supplemental Material for Expressive Prosody in Behavioral Variant Frontotemporal Degeneration and Late-Onset Psychiatric Disorders",
+  "pages": "1719490",
+  "editeur": "Frontiers Media SA",
+  "doi": "10.3389/fphar.2025.1719490",
+  "titreCrossref": "Correction: Psychiatric adverse events associated with infliximab: a cohort study from the French nationwide discharge abstract database",
   "score": 1,
-  "openalex": "https://openalex.org/W4414874423",
+  "openalex": "https://openalex.org/W4415444520",
   "citations": 0,
-  "revueOpenAlex": "Neuropsychology",
+  "revueOpenAlex": "Frontiers in Pharmacology",
   "accesLibre": true,
-  "urlAccesLibre": "https://doi.org/10.1037/neu0001041.supp",
-  "institutions": []
+  "urlAccesLibre": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1719490/pdf",
+  "institutions": [
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": null
+   },
+   {
+    "nom": "Laboratoire Traitement du Signal et de l'Image",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Rennes",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Rennes",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "eck2025first",
@@ -1117,7 +1433,7 @@
   "auteurs": [
    "Eck, Marion",
    "Mouchonnet, Margot",
-   "Vaglio, Ana\\\"\\is",
+   "Vaglio, Anaïs",
    "Thomas, Pierre",
    "Amad, Ali",
    "Fovet, Thomas"
@@ -1440,65 +1756,6 @@
   ]
  },
  {
-  "cle": "thillard2025psychiatric",
-  "type": "article",
-  "titre": "Psychiatric adverse events associated with infliximab: a cohort study from the French nationwide discharge abstract database (vol 1, 513, 2020)",
-  "auteurs": [
-   "Thillard, Eve-Marie",
-   "Gautier, Sophie",
-   "Babykina, Evgeniya",
-   "Carton, Louise",
-   "Amad, Ali",
-   "Bouzille, Guillaume",
-   "Beuscart, Jean-Baptiste",
-   "Chazard, Emmanuel"
-  ],
-  "annee": 2025,
-  "revue": "Frontiers in pharmacology",
-  "volume": "16",
-  "numero": "",
-  "pages": "",
-  "editeur": "FRONTIERS MEDIA SA AVENUE DU TRIBUNAL FEDERAL 34, LAUSANNE, CH-1015, SWITZERLAND",
-  "doi": "10.3389/fphar.2025.1719490",
-  "titreCrossref": "Correction: Psychiatric adverse events associated with infliximab: a cohort study from the French nationwide discharge abstract database",
-  "score": 0.93,
-  "openalex": "https://openalex.org/W4415444520",
-  "citations": 0,
-  "revueOpenAlex": "Frontiers in Pharmacology",
-  "accesLibre": true,
-  "urlAccesLibre": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1719490/pdf",
-  "institutions": [
-   {
-    "nom": "Université de Lille",
-    "pays": "FR"
-   },
-   {
-    "nom": "Centre Hospitalier Universitaire de Lille",
-    "pays": "FR"
-   },
-   {
-    "nom": "Inserm",
-    "pays": "FR"
-   },
-   {
-    "nom": "Lille Neurosciences & Cognition",
-    "pays": null
-   },
-   {
-    "nom": "Laboratoire Traitement du Signal et de l'Image",
-    "pays": "FR"
-   },
-   {
-    "nom": "Centre Hospitalier Universitaire de Rennes",
-    "pays": "FR"
-   },
-   {
-    "nom": "Université de Rennes",
-    "pays": "FR"
-   }
-  ]
- },
- {
   "cle": "fovet2025psychiatric",
   "type": "article",
   "titre": "Psychiatric disorders and mental health care among incarcerated men: A prerelease cross-sectional study in France",
@@ -1582,7 +1839,7 @@
   "volume": "37",
   "numero": "2",
   "pages": "160–162",
-  "editeur": "American Psychiatric Association Washington, DC",
+  "editeur": "American Psychiatric Association, Washington, DC",
   "doi": "10.1176/appi.neuropsych.20240072",
   "titreCrossref": "The Population-Based Incidence and Prevalence of Catatonia",
   "score": 1,
@@ -2086,50 +2343,6 @@
   ]
  },
  {
-  "cle": "vivier2024electroconvulsivotherapie",
-  "type": "inproceedings",
-  "titre": "L’électroconvulsivothérapie, toute une (psycho) éducation!",
-  "auteurs": [
-   "Vivier, Jules",
-   "Musset, Emilie",
-   "Magnat, Maeva",
-   "Fovet, Thomas",
-   "Amad, Ali"
-  ],
-  "annee": 2024,
-  "revue": "Annales Médico-psychologiques, revue psychiatrique",
-  "volume": "",
-  "numero": "",
-  "pages": "",
-  "editeur": "",
-  "doi": "10.1016/j.amp.2024.03.009",
-  "titreCrossref": "L’électroconvulsivothérapie, toute une (psycho)éducation !",
-  "score": 1,
-  "openalex": "https://openalex.org/W4398785380",
-  "citations": 0,
-  "revueOpenAlex": "Annales Médico-psychologiques revue psychiatrique",
-  "accesLibre": false,
-  "urlAccesLibre": null,
-  "institutions": [
-   {
-    "nom": "Inserm",
-    "pays": "FR"
-   },
-   {
-    "nom": "Université de Lille",
-    "pays": "FR"
-   },
-   {
-    "nom": "Centre Hospitalier Universitaire de Lille",
-    "pays": "FR"
-   },
-   {
-    "nom": "Lille Neurosciences & Cognition",
-    "pays": null
-   }
-  ]
- },
- {
   "cle": "feghoul2024mgrformer",
   "type": "inproceedings",
   "titre": "Mgrformer: a multimodal transformer approach for surgical gesture recognition",
@@ -2462,7 +2675,7 @@
   "volume": "274",
   "numero": "1",
   "pages": "83–86",
-  "editeur": "Springer Berlin Heidelberg Berlin/Heidelberg",
+  "editeur": "Springer Berlin Heidelberg, Berlin/Heidelberg",
   "doi": "10.1007/s00406-022-01533-2",
   "titreCrossref": "Right temporoparietal junction transcranial direct current stimulation in the treatment of functional dissociative seizures: a case series",
   "score": 1,
@@ -2741,7 +2954,7 @@
   "volume": "58",
   "numero": "1",
   "pages": "25–34",
-  "editeur": "Springer Berlin Heidelberg Berlin/Heidelberg",
+  "editeur": "Springer Berlin Heidelberg, Berlin/Heidelberg",
   "doi": "10.1007/s00127-022-02339-2",
   "titreCrossref": "Admission to jail and psychotic symptoms: a study of the psychotic continuum in a sample of recently incarcerated men",
   "score": 1,
@@ -2917,7 +3130,7 @@
   "volume": "36",
   "numero": "4",
   "pages": "309–315",
-  "editeur": "Sage Publications Sage CA: Los Angeles, CA",
+  "editeur": "Sage Publications, Sage CA: Los Angeles, CA",
   "doi": "10.1177/08919887221149142",
   "titreCrossref": "Assessment of a Suicide Prevention Gatekeeper Training Program for Nursing Home Staff",
   "score": 1,
@@ -3201,8 +3414,7 @@
   "type": "article",
   "titre": "Electroconvulsive Therapy Restores Higher-Level Cognition in Catatonia",
   "auteurs": [
-   "Amad",
-   "Ali"
+   "Amad, Ali"
   ],
   "annee": 2023,
   "revue": "The Journal of ECT",
@@ -3587,7 +3799,7 @@
    "Lathiere, Thomas",
    "Khelfaoui, Kamélia",
    "Rousselle, Margot",
-   "El Qaoubii, Ouma\\\"\\ima",
+   "El Qaoubii, Oumaïma",
    "Vuotto, Fanny",
    "Faure, Karine",
    "others"
@@ -3809,7 +4021,37 @@
   "volume": "71",
   "numero": "",
   "pages": "101537",
-  "editeur": "Elsevier Masson"
+  "editeur": "Elsevier Masson",
+  "doi": "10.1016/j.respe.2023.101537",
+  "titreCrossref": "Saisonnalité de la catatonie en France",
+  "score": 1,
+  "openalex": "https://openalex.org/W4321782253",
+  "citations": 0,
+  "revueOpenAlex": "Revue d'Épidémiologie et de Santé Publique",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   },
+   {
+    "nom": "Evaluation des technologies de santé et des pratiques médicales",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "feghoul2023spatial",
@@ -4294,7 +4536,7 @@
   "volume": "34",
   "numero": "4",
   "pages": "386–392",
-  "editeur": "American Psychiatric Association Washington, DC",
+  "editeur": "American Psychiatric Association, Washington, DC",
   "doi": "10.1176/appi.neuropsych.21070181",
   "titreCrossref": "Clinical Neuroimaging Findings in Catatonia: Neuroradiological Reports of MRI Scans of Psychiatric Inpatients With and Without Catatonia",
   "score": 1,
@@ -4532,7 +4774,7 @@
   "volume": "25",
   "numero": "5",
   "pages": "895–902",
-  "editeur": "Springer Vienna Vienna",
+  "editeur": "Springer Vienna, Vienna",
   "doi": "10.1007/s00737-022-01253-5",
   "titreCrossref": "Gender-related associations between psychiatric disorders and alcohol use disorder: Findings from the french “Mental health in the general population” survey",
   "score": 1,
@@ -4650,7 +4892,7 @@
   "volume": "",
   "numero": "",
   "pages": "540–544",
-  "editeur": "SAGE Publications 1 Oliver's Yard, 55 City Road, London, EC1Y 1SP",
+  "editeur": "SAGE Publications, 1 Oliver's Yard, 55 City Road, London, EC1Y 1SP",
   "doi": "10.3233/shti220517",
   "titreCrossref": "Goupile: A New Paradigm for the Development and Implementation of Clinical Report Forms",
   "score": 1,
@@ -4698,7 +4940,7 @@
   "volume": "3",
   "numero": "1",
   "pages": "sgac053",
-  "editeur": "Oxford University Press US",
+  "editeur": "Oxford University Press, US",
   "doi": "10.1093/schizbullopen/sgac053",
   "titreCrossref": "History of ECT in Schizophrenia: From Discovery to Current Use",
   "score": 1,
@@ -5022,7 +5264,7 @@
   "volume": "56",
   "numero": "1",
   "pages": "14–15",
-  "editeur": "Sage Publications Sage UK: London, England",
+  "editeur": "Sage Publications, Sage UK: London, England",
   "doi": "10.1177/00048674211011242",
   "titreCrossref": "rTMS for depression: The difficult transition from research to clinical practice",
   "score": 1,
@@ -5116,7 +5358,7 @@
   "volume": "56",
   "numero": "6",
   "pages": "603–616",
-  "editeur": "Sage Publications Sage UK: London, England",
+  "editeur": "Sage Publications, Sage UK: London, England",
   "doi": "10.1177/00048674211043455",
   "titreCrossref": "Suicide mortality after a nonfatal suicide attempt: A systematic review and meta-analysis",
   "score": 1,
@@ -5558,7 +5800,7 @@
   "volume": "1",
   "numero": "",
   "pages": "2",
-  "editeur": "SAGE Publications Sage UK: London, England",
+  "editeur": "SAGE Publications, Sage UK: London, England",
   "doi": "10.1177/0004867420952535",
   "titreCrossref": "Effectiveness of electroconvulsive therapy in a patient with radiation-induced brain injuries",
   "score": 1,
@@ -5697,7 +5939,13 @@
   "cle": "pawlak2021impact",
   "type": "article",
   "titre": "Impact d’une vidéo pédagogique sur les croyances et représentations relatives à l’électro-convulsivothérapie chez les psychiatres des Hauts-de-France et d’Occitanie",
-  "auteurs": [],
+  "auteurs": [
+   "Pawlak, Simon",
+   "Wathelet, Marielle",
+   "Olivier, François",
+   "Fovet, Thomas",
+   "Amad, Ali"
+  ],
   "annee": 2021,
   "revue": "L'encéphale",
   "volume": "47",
@@ -5751,16 +5999,7 @@
   "volume": "47",
   "numero": "5",
   "pages": "441–444",
-  "editeur": "",
-  "doi": "10.1017/9781911623137.074",
-  "titreCrossref": "Electroconvulsive Therapy",
-  "score": 1,
-  "openalex": "https://openalex.org/W4388479134",
-  "citations": 1,
-  "revueOpenAlex": "Cambridge University Press eBooks",
-  "accesLibre": false,
-  "urlAccesLibre": null,
-  "institutions": []
+  "editeur": ""
  },
  {
   "cle": "yrondi2021tachypsychie",
@@ -5779,7 +6018,89 @@
   "volume": "179",
   "numero": "4",
   "pages": "341–344",
-  "editeur": ""
+  "editeur": "",
+  "doi": "10.1016/j.amp.2021.02.022",
+  "titreCrossref": "La tachypsychie",
+  "score": 1,
+  "openalex": "https://openalex.org/W4214533778",
+  "citations": 1,
+  "revueOpenAlex": "Annales Médico-psychologiques, revue psychiatrique",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Université Toulouse III - Paul Sabatier",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Toulouse",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Purpan",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Toulouse",
+    "pays": "FR"
+   },
+   {
+    "nom": "Toulouse NeuroImaging Center",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Bichat-Claude-Bernard",
+    "pays": "FR"
+   },
+   {
+    "nom": "GHU Paris psychiatrie & neurosciences",
+    "pays": "FR"
+   },
+   {
+    "nom": "NeuroDiderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Groupe Hospitalo-Universitaire Paris Nord",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences Cognitives et Sciences Affectives",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpitaux Universitaires de Strasbourg",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Strasbourg",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "leroy2021mental",
@@ -5790,7 +6111,7 @@
    "Wathelet, Marielle",
    "Fovet, Thomas",
    "Habran, Enguerrand",
-   "Granon, Beno\\^\\it",
+   "Granon, Benoît",
    "Martignène, Niels",
    "Amad, Ali",
    "Notredame, Charles-Edouard",
@@ -5906,7 +6227,15 @@
   "cle": "horn2021psychological",
   "type": "article",
   "titre": "Psychological impact of the COVID-19 pandemic on non-frontline healthcare workers",
-  "auteurs": [],
+  "auteurs": [
+   "Horn, Mathilde",
+   "Wathelet, Marielle",
+   "Fovet, Thomas",
+   "Collet, François",
+   "Vaiva, Guillaume",
+   "d'Hondt, Fabien",
+   "Amad, Ali"
+  ],
   "annee": 2021,
   "revue": "General hospital psychiatry",
   "volume": "72",
@@ -5985,7 +6314,7 @@
   "volume": "271",
   "numero": "8",
   "pages": "1559–1559",
-  "editeur": "SPRINGER HEIDELBERG TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY",
+  "editeur": "SPRINGER HEIDELBERG, TIERGARTENSTRASSE 17, D-69121 HEIDELBERG, GERMANY",
   "doi": "10.1007/s00406-021-01233-3",
   "titreCrossref": "Religiosity and prevalence of suicide, psychiatric disorders and psychotic symptoms in the French general population",
   "score": 1,
@@ -6393,18 +6722,90 @@
   "numero": "1",
   "pages": "112–120",
   "editeur": "Oxford University Press",
-  "doi": "10.1093/alcalc/agaa003",
-  "titreCrossref": "Alcohol Use Disorder is Differently Associated with Psychotic Symptoms According to Underlying Psychiatric Disorders: A General Population Study",
+  "doi": "10.1093/alcalc/agz077",
+  "titreCrossref": "Alcohol Use Disorder Is Differently Associated With Psychotic Symptoms According To Underlying Psychiatric Disorders: A General Population Study",
   "score": 1,
-  "openalex": "https://openalex.org/W3005632332",
-  "citations": 6,
+  "openalex": "https://openalex.org/W2979842203",
+  "citations": 18,
   "revueOpenAlex": "Alcohol and Alcoholism",
   "accesLibre": false,
   "urlAccesLibre": null,
   "institutions": [
    {
-    "nom": "University of Southern California",
-    "pays": "US"
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris-Est Créteil",
+    "pays": "FR"
+   },
+   {
+    "nom": "Paris-Est Sup",
+    "pays": "FR"
+   },
+   {
+    "nom": "Fondation FondaMental",
+    "pays": "FR"
+   },
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpitaux Universitaires Henri-Mondor",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lyon 1 Université",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lyon",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre de Recherche en Neurosciences de Lyon",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Le Vinatier",
+    "pays": "FR"
+   },
+   {
+    "nom": "King's College London",
+    "pays": "GB"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences Cognitives et Sciences Affectives",
+    "pays": "FR"
+   },
+   {
+    "nom": "Evaluation et recherche en services et politiques en santé pour les populations vulnérables",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sorbonne Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Diderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Optimisation Thérapeutique en Neuropsychopharmacologie",
+    "pays": "FR"
    }
   ]
  },
@@ -6704,7 +7105,7 @@
   "volume": "10",
   "numero": "1",
   "pages": "10116",
-  "editeur": "Nature Publishing Group UK London",
+  "editeur": "Nature Publishing Group UK, London",
   "doi": "10.1038/s41598-020-65877-2",
   "titreCrossref": "Drum training induces  long-term plasticity in the cerebellum and connected cortical thickness",
   "score": 1,
@@ -6769,7 +7170,7 @@
   "type": "article",
   "titre": "Efficacy of tDCS for bipolar depression in a patient with spinocerebellar ataxia: a case report",
   "auteurs": [
-   "Granon, Beno\\^\\it",
+   "Granon, Benoît",
    "Bénard, Victoire",
    "Devos, David",
    "Geoffroy, Pierre A",
@@ -7082,7 +7483,7 @@
   "volume": "267",
   "numero": "11",
   "pages": "3371–3377",
-  "editeur": "Springer Berlin Heidelberg Berlin/Heidelberg",
+  "editeur": "Springer Berlin Heidelberg, Berlin/Heidelberg",
   "doi": "10.1007/s00415-020-10020-4",
   "titreCrossref": "High diagnostic value of plasma Niemann-Pick type C biomarkers in adults with selected neurological and/or psychiatric disorders",
   "score": 1,
@@ -7220,7 +7621,33 @@
   "volume": "82",
   "numero": "1",
   "pages": "20m13641–20m13641",
-  "editeur": ""
+  "editeur": "",
+  "doi": "10.4088/jcp.20m13641",
+  "titreCrossref": "Is COVID-19 Associated With Posttraumatic Stress Disorder?",
+  "score": 1,
+  "openalex": "https://openalex.org/W3110797550",
+  "citations": 66,
+  "revueOpenAlex": "The Journal of Clinical Psychiatry",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lille Neurosciences & Cognition",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "fovet2020language",
@@ -7357,6 +7784,20 @@
   ]
  },
  {
+  "cle": "amad2020neuroplasticite",
+  "type": "phdthesis",
+  "titre": "Neuroplasticité et troubles psychiatriques: approche multi-échelle et transdiagnostique",
+  "auteurs": [
+   "Amad, Ali"
+  ],
+  "annee": 2020,
+  "revue": "Université de Lille",
+  "volume": "",
+  "numero": "",
+  "pages": "",
+  "editeur": ""
+ },
+ {
   "cle": "eck2020offre",
   "type": "article",
   "titre": "Offre de soins et recours aux hospitalisations psychiatriques en milieu pénitentiaire: une étude observationnelle dans le Nord de la France",
@@ -7425,7 +7866,7 @@
   "volume": "26",
   "numero": "3",
   "pages": "208–223",
-  "editeur": "Sage Publications Sage CA: Los Angeles, CA",
+  "editeur": "Sage Publications, Sage CA: Los Angeles, CA",
   "doi": "10.1177/1073858419867083",
   "titreCrossref": "Plastic Adaptation to Pathology in Psychiatry: Are Patients with Psychiatric Disorders Pathological Experts?",
   "score": 1,
@@ -8164,7 +8605,7 @@
   "volume": "71",
   "numero": "8",
   "pages": "824–828",
-  "editeur": "American Psychiatric Association Washington, DC",
+  "editeur": "American Psychiatric Association, Washington, DC",
   "doi": "10.1176/appi.ps.201900497",
   "titreCrossref": "Utilization of Hospital-Level Mental Health Care Services for Inmates in France: A Transversal Study",
   "score": 1,
@@ -8181,34 +8622,17 @@
   ]
  },
  {
-  "cle": "benard2019facteurs",
-  "type": "article",
-  "titre": "",
-  "auteurs": [
-   "Benard, V",
-   "Pignon, B",
-   "Geoffroy, PA",
-   "Benradia, I",
-   "Roelandt, J-L",
-   "Rolland, B",
-   "Fovet, T",
-   "D’Hondt, F",
-   "Østergaard, SD",
-   "Thomas, P",
-   "others"
-  ],
-  "annee": 2019,
-  "revue": "French Journal of Psychiatry",
-  "volume": "1",
-  "numero": "",
-  "pages": "S128",
-  "editeur": "No longer published by Elsevier"
- },
- {
   "cle": "buyle2019caracteristiques",
   "type": "article",
   "titre": "Caractéristiques socio-démographiques et cliniques des adolescents détenus hospitalisés en unité hospitalière spécialement aménagée: résultats d’une étude transversale nationale",
-  "auteurs": [],
+  "auteurs": [
+   "Buyle-Bodin, Suzanne",
+   "Amad, Ali",
+   "Medjkane, François",
+   "Bourion-Bedes, Stéphanie",
+   "Thomas, Pierre",
+   "Fovet, Thomas"
+  ],
   "annee": 2019,
   "revue": "L'encéphale",
   "volume": "45",
@@ -8257,7 +8681,7 @@
  {
   "cle": "fovet2019cert",
   "type": "article",
-  "titre": "CERT’IN\\copyright: un logiciel libre d’aide à la rédaction du certificat médical initial pour les mesures de soins psychiatriques sans consentement",
+  "titre": "CERT’IN©: un logiciel libre d’aide à la rédaction du certificat médical initial pour les mesures de soins psychiatriques sans consentement",
   "auteurs": [
    "Fovet, Thomas",
    "Horn, Mathilde",
@@ -8274,16 +8698,20 @@
   "pages": "1329–1330",
   "editeur": "Elsevier Masson",
   "doi": "10.1016/j.lpm.2019.09.053",
-  "titreCrossref": "CERT’IN© : un logiciel libre d’aide à la rédaction du certificat médical initial pour les mesures de soins psychiatriques sans consentement",
+  "titreCrossref": "CERT’IN© : un logiciel libre d’aide à la rédaction du certificat médical initial pour les mesures de soins psychiatriques sans consentement",
   "score": 1,
   "openalex": "https://openalex.org/W2985044035",
-  "citations": 0,
+  "citations": 1,
   "revueOpenAlex": "La Presse Médicale",
-  "accesLibre": false,
-  "urlAccesLibre": null,
+  "accesLibre": true,
+  "urlAccesLibre": "https://www.sciencedirect.com/science/article/am/pii/S0755498219304592",
   "institutions": [
    {
     "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
     "pays": "FR"
    },
    {
@@ -8292,10 +8720,6 @@
    },
    {
     "nom": "Sciences Cognitives et Sciences Affectives",
-    "pays": "FR"
-   },
-   {
-    "nom": "Unité de Recherche Pluridisciplinaire Sport, Santé, Société",
     "pays": "FR"
    }
   ]
@@ -8506,6 +8930,112 @@
   ]
  },
  {
+  "cle": "benard2019facteurs",
+  "type": "article",
+  "titre": "Facteurs de risque et caractéristiques de la dépression psychotique: résultats d’une étude épidémiologique en population générale française",
+  "auteurs": [
+   "Benard, V",
+   "Pignon, B",
+   "Geoffroy, PA",
+   "Benradia, I",
+   "Roelandt, J-L",
+   "Rolland, B",
+   "Fovet, T",
+   "D’Hondt, F",
+   "Østergaard, SD",
+   "Thomas, P",
+   "others"
+  ],
+  "annee": 2019,
+  "revue": "French Journal of Psychiatry",
+  "volume": "1",
+  "numero": "",
+  "pages": "S128",
+  "editeur": "No longer published by Elsevier",
+  "doi": "10.1016/j.fjpsy.2019.10.372",
+  "titreCrossref": "Facteurs de risque et caractéristiques de la dépression psychotique : résultats d’une étude épidémiologique en population générale française",
+  "score": 1,
+  "openalex": "https://openalex.org/W3031383725",
+  "citations": 0,
+  "revueOpenAlex": "French Journal of Psychiatry",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences Cognitives et Sciences Affectives",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris-Est Créteil",
+    "pays": "FR"
+   },
+   {
+    "nom": "Paris-Est Sup",
+    "pays": "FR"
+   },
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpitaux Universitaires Henri-Mondor",
+    "pays": "FR"
+   },
+   {
+    "nom": "Pôle de recherche et d'enseignement supérieur Université Paris-Est",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Bichat-Claude-Bernard",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Diderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Evaluation et recherche en services et politiques en santé pour les populations vulnérables",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lyon",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Le Vinatier",
+    "pays": "FR"
+   },
+   {
+    "nom": "Aarhus University",
+    "pays": "DK"
+   },
+   {
+    "nom": "Aarhus University Hospital",
+    "pays": "DK"
+   },
+   {
+    "nom": "Aarhus Institute of Advanced Studies",
+    "pays": "DK"
+   }
+  ]
+ },
+ {
   "cle": "amad2019fkbp5",
   "type": "article",
   "titre": "FKBP5 gene variants and borderline personality disorder",
@@ -8694,7 +9224,33 @@
   "volume": "10",
   "numero": "3",
   "pages": "154–161",
-  "editeur": "Elsevier Masson"
+  "editeur": "Elsevier Masson",
+  "doi": "10.1016/j.praneu.2019.07.001",
+  "titreCrossref": "L’électroconvulsivothérapie en psychiatrie et neurologie",
+  "score": 1,
+  "openalex": "https://openalex.org/W2967718083",
+  "citations": 5,
+  "revueOpenAlex": "Pratique Neurologique - FMC",
+  "accesLibre": true,
+  "urlAccesLibre": "https://www.sciencedirect.com/science/article/am/pii/S1878776219300676?via%3Dihub",
+  "institutions": [
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences Cognitives et Sciences Affectives",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "d2019enseignement",
@@ -9141,7 +9697,7 @@
   "volume": "52",
   "numero": "6",
   "pages": "573–584",
-  "editeur": "Sage Publications Sage UK: London, England",
+  "editeur": "Sage Publications, Sage UK: London, England",
   "doi": "10.1177/0004867417744255",
   "titreCrossref": "A latent class analysis of psychotic symptoms in the general population",
   "score": 1,
@@ -9468,21 +10024,178 @@
   "cle": "geoffroy2018frontieres",
   "type": "inproceedings",
   "titre": "Aux frontières de la sémiologie psychiatrique!",
-  "auteurs": [],
+  "auteurs": [
+   "Geoffroy, Pierre A",
+   "Fovet, Thomas",
+   "Yrondi, Antoine",
+   "Quiles, Clélia",
+   "Benzerouk, Farid",
+   "Peyre, Hugo",
+   "Rolland, Benjamin",
+   "Donde, Clément",
+   "Hoertel, Nicolas",
+   "Rousseau, Pierre-François",
+   "others"
+  ],
   "annee": 2018,
   "revue": "Annales Médico-psychologiques, revue psychiatrique",
   "volume": "176",
   "numero": "8",
   "pages": "801–802",
-  "editeur": ""
+  "editeur": "",
+  "doi": "10.1016/j.amp.2018.08.012",
+  "titreCrossref": "Aux frontières de la sémiologie psychiatrique !",
+  "score": 1,
+  "openalex": "https://openalex.org/W2891703934",
+  "citations": 2,
+  "revueOpenAlex": "Annales Médico-psychologiques, revue psychiatrique",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Sorbonne Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Lariboisière",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Saint-Louis",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Diderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Optimisation Thérapeutique en Neuropsychopharmacologie",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sciences Cognitives et Sciences Affectives",
+    "pays": "FR"
+   },
+   {
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Purpan",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Bordeaux",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Charles Perrens",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Reims",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Robert-Debré",
+    "pays": "FR"
+   },
+   {
+    "nom": "Cognition, Santé, Société",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Reims Champagne-Ardenne",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Le Vinatier",
+    "pays": "FR"
+   },
+   {
+    "nom": "Lyon 1 Université",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Corentin-Celton",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Descartes",
+    "pays": "FR"
+   },
+   {
+    "nom": "Aix-Marseille Université",
+    "pays": "FR"
+   },
+   {
+    "nom": "Institut de Neurosciences de la Timone",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris-Est Créteil",
+    "pays": "FR"
+   },
+   {
+    "nom": "Paris-Est Sup",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpitaux Universitaires Henri-Mondor",
+    "pays": "FR"
+   },
+   {
+    "nom": "Pôle de recherche et d'enseignement supérieur Université Paris-Est",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Montpellier",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Bordeaux",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Nîmes",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Pellegrin",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sommeil, Addiction et Neuropsychiatrie",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Lille Nord de France",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "amad2018boite",
   "type": "article",
-  "titre": "Bo\\^\\ite à outil translationnelle du psychiatre face aux situations de résistances et complexes",
+  "titre": "Boîte à outil translationnelle du psychiatre face aux situations de résistances et complexes",
   "auteurs": [
-   "Amad",
-   "A"
+   "Amad, A"
   ],
   "annee": 2018,
   "revue": "French Journal of Psychiatry",
@@ -9667,13 +10380,21 @@
   "cle": "leroy2018catatonia",
   "type": "article",
   "titre": "Catatonia associated with a SCN2A-related disorder in a 4-year-old child",
-  "auteurs": [],
+  "auteurs": [
+   "Leroy, Arnaud",
+   "Corfiotti, Claire",
+   "Nguyen The Tich, Sylvie",
+   "Ferrafiat, Vladimir",
+   "Amad, Ali",
+   "Jardri, Renaud",
+   "Medjkane, François"
+  ],
   "annee": 2018,
   "revue": "Pediatrics",
   "volume": "142",
   "numero": "5",
   "pages": "e20181231",
-  "editeur": "American Academy of Pediatrics Elk Grove Village, IL, USA",
+  "editeur": "American Academy of Pediatrics, Elk Grove Village, IL, USA",
   "doi": "10.1542/peds.2018-1231",
   "titreCrossref": "Catatonia Associated With a <i>SCN2A</i>-Related Disorder in a 4-Year-Old Child",
   "score": 1,
@@ -9726,53 +10447,7 @@
   "volume": "44",
   "numero": "4",
   "pages": "372–378",
-  "editeur": "",
-  "doi": "10.26226/morressier.5d1a037657558b317a14064d",
-  "titreCrossref": "ON THE RUN: A REVIEW OF DELUSIONAL MISIDENTIFICATION SYNDROMES",
-  "score": 1,
-  "openalex": "https://openalex.org/W4213262512",
-  "citations": 0,
-  "revueOpenAlex": null,
-  "accesLibre": false,
-  "urlAccesLibre": null,
-  "institutions": []
- },
- {
-  "cle": "zahid2018diazepam",
-  "type": "article",
-  "titre": "Diazepam fails to alter anxiety-like responses but affects motor function in a white-black test paradigm in larval zebrafish (Danio rerio)",
-  "auteurs": [
-   "Zahid, Hifsa",
-   "Tsang, Benjamin",
-   "Ahmed, Hira",
-   "Lee, Richard Chi Yeung",
-   "Tran, Steven",
-   "Gerlai, Robert"
-  ],
-  "annee": 2018,
-  "revue": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
-  "volume": "83",
-  "numero": "",
-  "pages": "127–136",
-  "editeur": "Elsevier",
-  "doi": "10.1016/j.pnpbp.2018.01.012",
-  "titreCrossref": "Diazepam fails to alter anxiety-like responses but affects motor function in a white-black test paradigm in larval zebrafish ( Danio rerio )",
-  "score": 1,
-  "openalex": "https://openalex.org/W2792100086",
-  "citations": 17,
-  "revueOpenAlex": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
-  "accesLibre": false,
-  "urlAccesLibre": null,
-  "institutions": [
-   {
-    "nom": "University of Toronto",
-    "pays": "CA"
-   },
-   {
-    "nom": "Yahoo (Spain)",
-    "pays": "ES"
-   }
-  ]
+  "editeur": ""
  },
  {
   "cle": "kouidrat2018disordered",
@@ -10092,7 +10767,7 @@
   "volume": "268",
   "numero": "7",
   "pages": "675–687",
-  "editeur": "Springer Berlin Heidelberg Berlin/Heidelberg",
+  "editeur": "Springer Berlin Heidelberg, Berlin/Heidelberg",
   "doi": "10.1007/s00406-017-0819-5",
   "titreCrossref": "Is electroconvulsive therapy an evidence-based treatment for catatonia? A systematic review and meta-analysis",
   "score": 1,
@@ -10143,7 +10818,7 @@
  {
   "cle": "fovet2018application",
   "type": "article",
-  "titre": "L’application DICOSEMIOPSY\\copyright: un lexique de sémiologie psychiatrique illustré",
+  "titre": "L’application DICOSEMIOPSY©: un lexique de sémiologie psychiatrique illustré",
   "auteurs": [
    "Fovet, T",
    "Geoffroy, PA",
@@ -10159,16 +10834,20 @@
   "pages": "91–92",
   "editeur": "Elsevier Masson",
   "doi": "10.1016/j.encep.2017.12.001",
-  "titreCrossref": "L’application DICOSEMIOPSY ©  : un lexique de sémiologie psychiatrique illustré",
+  "titreCrossref": "L’application DICOSEMIOPSY © : un lexique de sémiologie psychiatrique illustré",
   "score": 1,
   "openalex": "https://openalex.org/W2789702306",
-  "citations": 3,
-  "revueOpenAlex": "L Encéphale",
+  "citations": 2,
+  "revueOpenAlex": "L'Encéphale",
   "accesLibre": false,
   "urlAccesLibre": null,
   "institutions": [
    {
     "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
     "pays": "FR"
    },
    {
@@ -10184,19 +10863,23 @@
     "pays": "FR"
    },
    {
-    "nom": "Délégation Paris 7",
-    "pays": "FR"
-   },
-   {
-    "nom": "Université Paris Cité",
-    "pays": "FR"
-   },
-   {
     "nom": "Sorbonne Paris Cité",
     "pays": "FR"
    },
    {
     "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Lariboisière",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Saint-Louis",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Diderot",
     "pays": "FR"
    },
    {
@@ -10340,7 +11023,7 @@
  {
   "cle": "fovet2018soins",
   "type": "article",
-  "titre": "Les soins psychiatriques sans consentement en milieu pénitentiaire sont-ils réservés aux patients \\guillemotleftdangereux\\guillemotright?",
+  "titre": "Les soins psychiatriques sans consentement en milieu pénitentiaire sont-ils réservés aux patients « dangereux »?",
   "auteurs": [
    "Fovet, T",
    "Bertrand, M",
@@ -10358,16 +11041,20 @@
   "pages": "568–570",
   "editeur": "Elsevier Masson",
   "doi": "10.1016/j.encep.2017.09.004",
-  "titreCrossref": "Les soins psychiatriques sans consentement en milieu pénitentiaire sont-ils réservés aux patients « dangereux » ?",
-  "score": 0.9,
+  "titreCrossref": "Les soins psychiatriques sans consentement en milieu pénitentiaire sont-ils réservés aux patients « dangereux » ?",
+  "score": 1,
   "openalex": "https://openalex.org/W2769186907",
-  "citations": 10,
-  "revueOpenAlex": "L Encéphale",
+  "citations": 15,
+  "revueOpenAlex": "L'Encéphale",
   "accesLibre": false,
   "urlAccesLibre": null,
   "institutions": [
    {
     "nom": "Centre National de la Recherche Scientifique",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université de Lille",
     "pays": "FR"
    },
    {
@@ -10464,7 +11151,7 @@
   "volume": "53",
   "numero": "6",
   "pages": "567–576",
-  "editeur": "Springer Berlin Heidelberg Berlin/Heidelberg",
+  "editeur": "Springer Berlin Heidelberg, Berlin/Heidelberg",
   "doi": "10.1007/s00127-018-1507-0",
   "titreCrossref": "Prevalence and predictors of no lifetime utilization of mental health treatment among people with mental disorders in France: findings from the ‘Mental Health in General Population’ (MHGP) survey",
   "score": 1,
@@ -10641,7 +11328,19 @@
   "cle": "carton2018supervised",
   "type": "article",
   "titre": "Supervised off-label prescribing of methylphenidate in adult ADHD",
-  "auteurs": [],
+  "auteurs": [
+   "Carton, Louise",
+   "Dondaine, Thibaut",
+   "Deheul, Sylvie",
+   "Marquié, Christelle",
+   "Brigadeau, François",
+   "Amad, Ali",
+   "Devos, David",
+   "Danel, Thierry",
+   "Bordet, Regis",
+   "Cottencin, Olivier",
+   "others"
+  ],
   "annee": 2018,
   "revue": "L'encéphale",
   "volume": "45",
@@ -11285,31 +11984,13 @@
   "volume": "175",
   "numero": "5",
   "pages": "486–491",
-  "editeur": ""
- },
- {
-  "cle": "quiles2017semiologie",
-  "type": "article",
-  "titre": "Sémiologie du syndrome catatonique Semiology of catatonic syndrome",
-  "auteurs": [
-   "Quiles, Clélia",
-   "Amad, Ali",
-   "Micoulaud-Franchi, Jean-Arthur",
-   "Fovet, Thomas",
-   "Thomas, Pierre"
-  ],
-  "annee": 2017,
-  "revue": "",
-  "volume": "",
-  "numero": "",
-  "pages": "",
   "editeur": "",
   "doi": "10.1016/j.amp.2017.03.008",
   "titreCrossref": "Sémiologie du syndrome catatonique",
   "score": 1,
   "openalex": "https://openalex.org/W2605418007",
-  "citations": 2,
-  "revueOpenAlex": "Annales Médico-psychologiques revue psychiatrique",
+  "citations": 5,
+  "revueOpenAlex": "Annales Médico-psychologiques, revue psychiatrique",
   "accesLibre": false,
   "urlAccesLibre": null,
   "institutions": [
@@ -11322,11 +12003,15 @@
     "pays": "FR"
    },
    {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
     "nom": "Centre Hospitalier Universitaire de Lille",
     "pays": "FR"
    },
    {
-    "nom": "Hôpital Fontmaure",
+    "nom": "Sciences Cognitives et Sciences Affectives",
     "pays": "FR"
    },
    {
@@ -11339,6 +12024,10 @@
    },
    {
     "nom": "Hôpital Pellegrin",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sommeil, Addiction et Neuropsychiatrie",
     "pays": "FR"
    }
   ]
@@ -11499,7 +12188,7 @@
   "volume": "27",
   "numero": "7",
   "pages": "1889–1895",
-  "editeur": "Springer US New York",
+  "editeur": "Springer US, New York",
   "doi": "10.1007/s11695-017-2715-5",
   "titreCrossref": "Surgical Management of Obesity Among People with Schizophrenia and Bipolar Disorder: a Systematic Review of Outcomes and Recommendations for Future Research",
   "score": 1,
@@ -11667,7 +12356,7 @@
   "titre": "Brain imaging in clinical psychiatry: From differential diagnosis to machine learning",
   "auteurs": [
    "Amad, Ali",
-   "Cancel, A\\\"\\ida",
+   "Cancel, Aïda",
    "Fovet, Thomas"
   ],
   "annee": 2016,
@@ -11739,7 +12428,7 @@
   "volume": "37",
   "numero": "1",
   "pages": "188–189",
-  "editeur": "SAGE Publications Sage CA: Los Angeles, CA",
+  "editeur": "SAGE Publications, Sage CA: Los Angeles, CA",
   "doi": "10.1080/08897077.2015.1052869",
   "titreCrossref": "Catatonia and Cannabis Withdrawal: A Case Report",
   "score": 1,
@@ -11843,7 +12532,7 @@
   "titre": "L’imagerie cérébrale en psychiatrie clinique: du diagnostic différentiel au machine learning",
   "auteurs": [
    "Amad, Ali",
-   "Cancel, A\\\"\\ida",
+   "Cancel, Aïda",
    "Fovet, Thomas"
   ],
   "annee": 2016,
@@ -12217,18 +12906,38 @@
   "numero": "5",
   "pages": "E15",
   "editeur": "American Public Health Association",
-  "doi": "10.2105/ajph.2016.303173",
-  "titreCrossref": "Metzl Responds",
-  "score": 1,
-  "openalex": "https://openalex.org/W4239743224",
-  "citations": 0,
+  "doi": "10.2105/ajph.2016.303065",
+  "titreCrossref": "Seasonal Influence on Mass Shootings",
+  "score": 0.67,
+  "openalex": "https://openalex.org/W2332514823",
+  "citations": 10,
   "revueOpenAlex": "American Journal of Public Health",
   "accesLibre": true,
-  "urlAccesLibre": "https://www.ncbi.nlm.nih.gov/pmc/articles/4985083",
+  "urlAccesLibre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985111/pdf/AJPH.2016.303065.pdf",
   "institutions": [
    {
-    "nom": "Vanderbilt Health",
-    "pays": "US"
+    "nom": "Inserm",
+    "pays": "FR"
+   },
+   {
+    "nom": "King's College London",
+    "pays": "GB"
+   },
+   {
+    "nom": "Université de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sorbonne Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Diderot",
+    "pays": "FR"
+   },
+   {
+    "nom": "Optimisation Thérapeutique en Neuropsychopharmacologie",
+    "pays": "FR"
    }
   ]
  },
@@ -12340,21 +13049,7 @@
   "volume": "92",
   "numero": "4",
   "pages": "295–303",
-  "editeur": "JLE Éditions",
-  "doi": "10.1016/b978-0-12-800454-8.00008-2",
-  "titreCrossref": "Transcranial Direct Current Stimulation",
-  "score": 1,
-  "openalex": "https://openalex.org/W2588180625",
-  "citations": 1,
-  "revueOpenAlex": "Elsevier eBooks",
-  "accesLibre": false,
-  "urlAccesLibre": null,
-  "institutions": [
-   {
-    "nom": "Harvard University",
-    "pays": "US"
-   }
-  ]
+  "editeur": ""
  },
  {
   "cle": "kouidrat2015advanced",
@@ -12573,8 +13268,7 @@
   "type": "inproceedings",
   "titre": "For a free and collaborative dissemination of psychiatric education",
   "auteurs": [
-   "Amad",
-   "A"
+   "Amad, A"
   ],
   "annee": 2015,
   "revue": "European psychiatry",
@@ -12683,8 +13377,7 @@
   "type": "inproceedings",
   "titre": "La sémiologie psychiatrique éclairée par les neurosciences",
   "auteurs": [
-   "Geoffroy",
-   "Pierre Alexis"
+   "Geoffroy, Pierre Alexis"
   ],
   "annee": 2015,
   "revue": "Annales Médico-psychologiques, revue psychiatrique",
@@ -12974,7 +13667,7 @@
   "volume": "41",
   "numero": "1",
   "pages": "291–299",
-  "editeur": "Oxford University Press US",
+  "editeur": "Oxford University Press, US",
   "doi": "10.1093/schbul/sbu097",
   "titreCrossref": "Resting-State Functional Connectivity of the Nucleus Accumbens in Auditory and Visual Hallucinations in Schizophrenia",
   "score": 1,
@@ -13059,8 +13752,7 @@
   "type": "article",
   "titre": "Actualités en génétique du trouble de personnalité borderline",
   "auteurs": [
-   "Amad",
-   "A"
+   "Amad, A"
   ],
   "annee": 2014,
   "revue": "La Lettre du psychiatre (Puteaux)",
@@ -13235,11 +13927,10 @@
   "type": "phdthesis",
   "titre": "Étude de la plasticité cérébrale en psychiatrie à partir de plusieurs modèles pathologiques: le trouble de personnalité borderline et les hallucinations",
   "auteurs": [
-   "Amad",
-   "Ali"
+   "Amad, Ali"
   ],
   "annee": 2014,
-  "revue": "",
+  "revue": "Université du Droit et de la Santé-Lille II",
   "volume": "",
   "numero": "",
   "pages": "",
@@ -13427,8 +14118,7 @@
   "type": "article",
   "titre": "New developments in the genetics of borderline personality disorder",
   "auteurs": [
-   "Amad",
-   "A"
+   "Amad, A"
   ],
   "annee": 2014,
   "revue": "European psychiatry",
@@ -13619,13 +14309,69 @@
   "volume": "172",
   "numero": "9",
   "pages": "752–755",
-  "editeur": ""
+  "editeur": "",
+  "doi": "10.1016/j.amp.2014.08.019",
+  "titreCrossref": "Sciences et psychiatrie",
+  "score": 1,
+  "openalex": "https://openalex.org/W2048998218",
+  "citations": 3,
+  "revueOpenAlex": "Annales Médico-psychologiques, revue psychiatrique",
+  "accesLibre": false,
+  "urlAccesLibre": null,
+  "institutions": [
+   {
+    "nom": "Assistance Publique – Hôpitaux de Paris",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Fernand-Widal",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Lariboisière",
+    "pays": "FR"
+   },
+   {
+    "nom": "Hôpital Saint-Louis",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Universitaire de Lille",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Lille Nord de France",
+    "pays": "FR"
+   },
+   {
+    "nom": "Sorbonne Paris Cité",
+    "pays": "FR"
+   },
+   {
+    "nom": "Centre Hospitalier Sainte-Anne",
+    "pays": "FR"
+   },
+   {
+    "nom": "Université Paris Descartes",
+    "pays": "FR"
+   }
+  ]
  },
  {
   "cle": "geoffroy2014arcuate",
   "type": "article",
   "titre": "The arcuate fasciculus in auditory-verbal hallucinations: a meta-analysis of diffusion-tensor-imaging studies",
-  "auteurs": [],
+  "auteurs": [
+   "Geoffroy, Pierre A",
+   "Houenou, Josselin",
+   "Duhamel, Alain",
+   "Amad, Ali",
+   "De Weijer, Antoin D",
+   "\\'Curčić-Blake, Branislava",
+   "Linden, David EJ",
+   "Thomas, Pierre",
+   "Jardri, Renaud"
+  ],
   "annee": 2014,
   "revue": "Schizophrenia research",
   "volume": "159",
@@ -13969,7 +14715,7 @@
  {
   "cle": "mautret2013representation",
   "type": "article",
-  "titre": "Représentation de la santé mentale en population musulmane d'après l'étude \\guillemotleftSanté mentale en population générale\\guillemotright(SMPG)",
+  "titre": "Représentation de la santé mentale en population musulmane d'après l'étude « Santé mentale en population générale »(SMPG)",
   "auteurs": [
    "Mautret, Émilie",
    "Amad, Ali",
@@ -13984,37 +14730,21 @@
   "numero": "7",
   "pages": "579–585",
   "editeur": "JLE",
-  "doi": "10.3917/inpsy.8907.0579",
-  "titreCrossref": "Représentation de la santé mentale en population musulmane d'après l'étude « Santé mentale en population générale » (SMPG)",
+  "doi": "10.1684/ipe.2013.1098",
+  "titreCrossref": "Représentation de la santé mentale en population musulmane d'après l'étude « Santé mentale en population générale » (SMPG)",
   "score": 1,
-  "openalex": "https://openalex.org/W4248549539",
-  "citations": 0,
-  "revueOpenAlex": "L information psychiatrique",
+  "openalex": "https://openalex.org/W2018177666",
+  "citations": 8,
+  "revueOpenAlex": "L'information psychiatrique",
   "accesLibre": true,
   "urlAccesLibre": "https://www.cairn.info/load_pdf.php?ID_ARTICLE=INPSY_8907_0579&download=1",
   "institutions": [
-   {
-    "nom": "Nexter (France)",
-    "pays": "FR"
-   },
-   {
-    "nom": "Université de Lille",
-    "pays": "FR"
-   },
    {
     "nom": "Centre Hospitalier Universitaire de Lille",
     "pays": "FR"
    },
    {
-    "nom": "Lille’s Cardiology Hospital",
-    "pays": "FR"
-   },
-   {
     "nom": "Université Lille Nord de France",
-    "pays": "FR"
-   },
-   {
-    "nom": "JUNIA",
     "pays": "FR"
    }
   ]
@@ -14214,8 +14944,7 @@
   "type": "phdthesis",
   "titre": "Etude des hallucinations dans la schizophrénie par imagerie en tenseur de diffusion et tractographie",
   "auteurs": [
-   "Amad",
-   "Ali"
+   "Amad, Ali"
   ],
   "annee": 2011,
   "revue": "",

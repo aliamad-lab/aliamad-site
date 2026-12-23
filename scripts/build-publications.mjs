@@ -24,9 +24,8 @@ const CACHE = 'data/cache-enrichissement.json';
 const SORTIE = 'src/data/publications.json';
 const RAPPORT = 'data/rapport-publications.md';
 
-// Crossref demande une adresse de contact pour l'accès au « pool poli », plus
-// rapide et plus stable que l'accès anonyme.
-const CONTACT = 'ali.amad@chu-lille.fr';
+// Identifiant générique : aucune donnée personnelle ne part dans les requêtes.
+const AGENT = 'static-site-bibliography/1.0';
 
 /* ------------------------------------------------------------------ */
 /* Lecture du BibTeX                                                   */
@@ -52,6 +51,11 @@ function delatex(s) {
   if (!s) return s;
   let out = s;
 
+  // {\^\i} → {\^i} : le i sans point se compose comme un i ordinaire
+  out = out.replace(/(\\[\^"'`])(?:\{\\i\}|\\i(?![a-z]))/g, '$1i');
+  out = out.replace(/\\v\{?(\w)\}?/g, (m, l) => (l + '\u030c').normalize('NFC'));
+  out = out.replace(/\\copyright/g, '©');
+
   // {\'e} et \'{e} → é
   out = out.replace(/\{\\(.)\{?(\w)\}?\}/g, (m, accent, lettre) => ACCENTS[`\\${accent}${lettre}`] ?? m);
   out = out.replace(/\\(.)\{(\w)\}/g, (m, accent, lettre) => ACCENTS[`\\${accent}${lettre}`] ?? m);
@@ -59,6 +63,9 @@ function delatex(s) {
 
   for (const [latex, lettre] of Object.entries(ACCENTS)) out = out.split(`{${latex}}`).join(lettre);
 
+  // {\c{c}}, {\O}, {\guillemotleft}…
+  out = out.replace(/\\c\s*\{?\s*([cC])\}?/g, (m, c) => (c === 'c' ? 'ç' : 'Ç'));
+  out = out.replace(/\\guillemotleft\s*/g, '« ').replace(/\s*\\guillemotright/g, ' »');
   out = out.replace(/\\&/g, '&').replace(/\\%/g, '%').replace(/\\\$/g, '$').replace(/\\_/g, '_');
   out = out.replace(/[{}]/g, '');
   out = out.replace(/\s+/g, ' ').trim();
@@ -72,7 +79,7 @@ function lireBib(chemin) {
   return blocs.map((bloc) => {
     const entete = /^@(\w+)\s*\{\s*([^,]*),/.exec(bloc);
     const champs = {};
-    for (const m of bloc.matchAll(/(\w+)\s*=\s*\{((?:[^{}]|\{[^{}]*\})*)\}/g)) {
+    for (const m of bloc.matchAll(/(\w+)\s*=\s*\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}/g)) {
       champs[m[1].toLowerCase()] = delatex(m[2]);
     }
     return {
@@ -81,7 +88,7 @@ function lireBib(chemin) {
       titre: champs.title ?? '',
       auteurs: decouperAuteurs(champs.author),
       annee: champs.year ? Number(champs.year) : null,
-      revue: champs.journal ?? champs.booktitle ?? '',
+      revue: champs.journal ?? champs.booktitle ?? champs.school ?? '',
       volume: champs.volume ?? '',
       numero: champs.number ?? '',
       pages: champs.pages ?? '',
@@ -96,6 +103,8 @@ function lireBib(chemin) {
  */
 function decouperAuteurs(champ) {
   if (!champ) return [];
+  // Une seule virgule et pas de « and » : c'est un auteur seul, « Nom, Prénom ».
+  if (!/\sand\s/.test(champ) && champ.split(',').length === 2) return [champ.trim()];
   const parties = /\sand\s/.test(champ) ? champ.split(/\s+and\s+/) : champ.split(/,\s*(?=[A-Z])/);
   return parties.map((a) => a.trim()).filter(Boolean);
 }
@@ -187,43 +196,98 @@ function similarite(a, b) {
 }
 
 /**
- * Un titre de moins de quatre mots significatifs ne permet pas un appariement
- * fiable : trop peu de matière pour distinguer un article d'un autre. On
- * préfère l'absence de DOI à un DOI faux.
+ * Vrai si l'un des titres commence exactement par l'autre : cas d'un sous-titre
+ * omis ou d'une traduction accolée. Partager les mêmes mots dans le désordre ne
+ * suffit pas, deux articles distincts sur un même sujet se confondraient.
  */
-const titreApparaissable = (t) => clefTitre(t).split(' ').filter((m) => m.length > 3).length >= 4;
+function inclusion(a, b) {
+  const [court, long] = [clefTitre(a), clefTitre(b)].sort((x, y) => x.length - y.length);
+  return court.split(' ').filter((m) => m.length > 3).length >= 4 && long.startsWith(`${court} `);
+}
 
+/**
+ * Tous les travaux d'Ali connus d'OpenAlex, en deux ou trois requêtes. L'auteur
+ * étant établi d'avance, l'appariement se fait ensuite sur place, sans
+ * interroger un service pour chaque référence.
+ */
+const AUTEUR_OPENALEX = 'A5036770387';
+
+async function chargerTravaux() {
+  const travaux = [];
+  const champs = 'id,doi,display_name,publication_year,cited_by_count,primary_location,open_access,authorships';
+  for (let page = 1; ; page++) {
+    const url = `https://api.openalex.org/works?filter=author.id:${AUTEUR_OPENALEX}&per-page=100&page=${page}&select=${champs}`;
+    const res = await fetch(url, { headers: { 'User-Agent': AGENT }, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) throw new Error(`OpenAlex ${res.status} : ${(await res.text()).slice(0, 200)}`);
+    const lot = await res.json();
+    travaux.push(...lot.results);
+    if (travaux.length >= lot.meta.count || !lot.results.length) break;
+  }
+  return travaux.filter((w) => w.doi);
+}
+
+function chercherDansTravaux(pub, travaux) {
+  const candidats = travaux
+    .filter((w) => estRectificatif(w.display_name) === estRectificatif(pub.titre))
+    .filter((w) => !pub.annee || Math.abs(w.publication_year - pub.annee) <= 2)
+    .map((w) => ({ w, score: similarite(pub.titre, w.display_name) }))
+    .filter(({ w, score }) => score >= 0.82 || inclusion(pub.titre, w.display_name))
+    .sort((a, b) => b.score - a.score);
+  if (!candidats.length) return null;
+  const { w, score } = candidats[0];
+  return {
+    doi: w.doi.replace(/^https?:\/\/doi\.org\//, ''),
+    titreCrossref: w.display_name,
+    score: Number(score.toFixed(2)),
+    ...resumer(w),
+  };
+}
+
+const estRectificatif = (t) => /^(correction|corrigendum|erratum|supplement)/i.test((t ?? '').trim());
+
+/**
+ * Un titre ressemblant ne suffit pas : Ali doit figurer parmi les auteurs du
+ * document trouvé. Sans ce contrôle, plusieurs références avaient reçu le DOI
+ * d'un article voisin écrit par d'autres.
+ */
 async function chercherCrossref(pub) {
-  if (!titreApparaissable(pub.titre)) return null;
+  if (!clefTitre(pub.titre)) return null;
 
   const requete = new URL('https://api.crossref.org/works');
   requete.searchParams.set('query.bibliographic', `${pub.titre} ${pub.revue}`.slice(0, 300));
-  requete.searchParams.set('rows', '3');
-  requete.searchParams.set('select', 'DOI,title,issued,container-title,type');
-  requete.searchParams.set('mailto', CONTACT);
+  requete.searchParams.set('query.author', 'Amad');
+  requete.searchParams.set('rows', '5');
+  requete.searchParams.set('select', 'DOI,title,subtitle,author,issued');
 
-  const res = await fetch(requete, { headers: { 'User-Agent': `aliamad.com (mailto:${CONTACT})` } });
-  if (!res.ok) return null;
+  const res = await fetch(requete, { headers: { 'User-Agent': AGENT }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) throw new Error(`Crossref ${res.status}`);
   const data = await res.json();
 
   for (const item of data.message?.items ?? []) {
-    const titreTrouve = item.title?.[0] ?? '';
-    const score = similarite(pub.titre, titreTrouve);
-    const anneeTrouvee = item.issued?.['date-parts']?.[0]?.[0];
-    // Un titre proche ne suffit pas : on exige aussi une année cohérente, sinon
-    // les errata et rééditions se font passer pour l'article original.
-    const anneeOk = !pub.annee || !anneeTrouvee || Math.abs(anneeTrouvee - pub.annee) <= 2;
-    if (score >= 0.82 && anneeOk) {
-      return { doi: item.DOI, titreCrossref: titreTrouve, score: Number(score.toFixed(2)) };
+    const titre = item.title?.[0] ?? '';
+    const complet = [titre, ...(item.subtitle ?? [])].join(' ');
+    const annee = item.issued?.['date-parts']?.[0]?.[0];
+    const anneeOk = !pub.annee || !annee || Math.abs(annee - pub.annee) <= 2;
+    const auteurOk = (item.author ?? []).some((a) => /\bamad$/i.test((a.family ?? a.name ?? '').trim()));
+    const score = Math.max(similarite(pub.titre, titre), similarite(pub.titre, complet));
+    const titreOk = score >= 0.82 || inclusion(pub.titre, complet);
+    if (titreOk && anneeOk && auteurOk && estRectificatif(titre) === estRectificatif(pub.titre)) {
+      return { doi: item.DOI, titreCrossref: titre, score: Number(score.toFixed(2)) };
     }
   }
   return null;
 }
 
 async function chercherOpenAlex(doi) {
-  const res = await fetch(`https://api.openalex.org/works/doi:${encodeURIComponent(doi)}?mailto=${CONTACT}`);
-  if (!res.ok) return null;
-  const w = await res.json();
+  const res = await fetch(`https://api.openalex.org/works/doi:${encodeURIComponent(doi)}`, {
+    headers: { 'User-Agent': AGENT },
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`OpenAlex ${res.status}`);
+  return resumer(await res.json());
+}
+
+function resumer(w) {
 
   const institutions = [];
   for (const a of w.authorships ?? []) {
@@ -262,8 +326,12 @@ console.log(`  ${publications.length} entrées`);
  */
 const corrections = JSON.parse(fs.readFileSync(CORRECTIONS, 'utf8'));
 
-const exclues = publications.filter((p) => p.cle in corrections.exclusions);
-publications = publications.filter((p) => !(p.cle in corrections.exclusions));
+// Scholar attribue parfois la même clé à deux entrées : l'exclusion par titre
+// permet alors de n'en viser qu'une.
+const titresExclus = new Set(Object.keys(corrections.exclusionsParTitre ?? {}).map(clefTitre));
+const aExclure = (p) => p.cle in corrections.exclusions || titresExclus.has(clefTitre(p.titre));
+const exclues = publications.filter(aExclure);
+publications = publications.filter((p) => !aExclure(p));
 if (exclues.length) console.log(`  ${exclues.length} entrée(s) écartée(s) manuellement`);
 
 let rectifiees = 0;
@@ -289,45 +357,52 @@ console.log('\nEnrichissement Crossref puis OpenAlex…');
 let apparies = 0;
 let avecInstitutions = 0;
 
-for (const [i, pub] of publications.entries()) {
+const manquantes = publications.filter((p) => clefTitre(p.titre) && !(clefTitre(p.titre) in cache));
+const travaux = manquantes.length ? await chargerTravaux() : [];
+console.log(`  ${manquantes.length} référence(s) à rechercher parmi ${travaux.length} travaux OpenAlex`);
+
+const restantes = [];
+for (const pub of manquantes) {
   const clef = clefTitre(pub.titre);
-
-  // Un DOI fourni par une correction fait autorité : on ne le cherche pas, on
-  // s'en sert directement pour interroger OpenAlex.
-  const doiManuel = corrections.remplacements[pub.cle]?.doi ?? null;
-
-  if (!(clef in cache)) {
-    try {
-      const cr = doiManuel ? { doi: doiManuel } : await chercherCrossref(pub);
-      let oa = null;
-      if (cr?.doi) {
-        await pause(120);
-        oa = await chercherOpenAlex(cr.doi);
-      }
-      cache[clef] = { ...(cr ?? {}), ...(oa ?? {}) };
-    } catch (err) {
-      console.warn(`  ! ${pub.titre.slice(0, 55)} — ${err.message}`);
-      cache[clef] = {};
-    }
-    await pause(120);
-    if (i % 20 === 0) fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
+  const doiManuel = corrections.remplacements[pub.cle]?.doi;
+  if (doiManuel) cache[clef] = { doi: doiManuel, ...((await chercherOpenAlex(doiManuel)) ?? {}) };
+  else {
+    const trouve = chercherDansTravaux(pub, travaux);
+    if (trouve) cache[clef] = trouve;
+    else restantes.push(pub);
   }
+}
+fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
 
-  Object.assign(pub, cache[clef]);
-
-  // Les corrections manuelles sont réappliquées : elles priment sur ce que les
-  // services renvoient, faute de quoi le cache écraserait le travail à la main.
-  const correction = corrections.remplacements[pub.cle];
-  if (correction) {
-    for (const [champ, valeur] of Object.entries(correction)) {
-      if (!champ.startsWith('_')) pub[champ] = valeur;
-    }
+// Crossref en dernier recours, une requête à la fois. S'il refuse, on s'arrête
+// là : ce qui n'a pas été cherché n'est pas mis en cache et le sera la fois
+// suivante.
+console.log(`  ${restantes.length} à chercher sur Crossref`);
+const limite = Date.now() + 45_000;
+let cherchees = 0;
+for (const pub of restantes) {
+  // Durée bornée : relancer le script reprend là où il s'est arrêté.
+  if (Date.now() > limite) break;
+  try {
+    const cr = await chercherCrossref(pub);
+    cache[clefTitre(pub.titre)] = cr ? { ...cr, ...((await chercherOpenAlex(cr.doi)) ?? {}) } : {};
+  } catch (err) {
+    console.warn(`  ! Crossref interrompu (${err.message}) à « ${pub.titre.slice(0, 50)} »`);
+    break;
   }
+  cherchees++;
+  fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
+  await pause(300);
+}
+if (cherchees < restantes.length) console.log(`  ${restantes.length - cherchees} restent à chercher : relancer npm run publications`);
+fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
 
-  if (pub.doi) apparies++;
-  if (pub.institutions?.length) avecInstitutions++;
-
-  if ((i + 1) % 25 === 0) console.log(`  ${i + 1}/${publications.length}`);
+for (const pub of publications) {
+  Object.assign(pub, cache[clefTitre(pub.titre)]);
+  // Les corrections manuelles priment sur ce que renvoient les services.
+  for (const [champ, valeur] of Object.entries(corrections.remplacements[pub.cle] ?? {})) {
+    if (!champ.startsWith('_')) pub[champ] = valeur;
+  }
 }
 
 fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
